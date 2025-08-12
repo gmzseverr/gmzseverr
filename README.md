@@ -2,7 +2,7 @@
 I’m a Full-Stack Developer with a diverse background.<br><br>💻 Skilled in React.js, Next.js, and Tailwind CSS for creating modern, responsive UIs.<br>⚙️ Experienced with Spring Boot and RESTful APIs for building solid backend systems.<br>🌱 Currently learning TypeScript to level up my frontend skills.<br>✨ Passionate, curious, and always eager to learn something new.
 
 ## 🌐 Connect With Me  
-[Portfolio](https://your-portfolio-link.com) | [LinkedIn](https://linkedin.com/in/yourprofile) 
+[Portfolio](https://portfolio-gamze.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/gamzesever/) 
 
 
 # 💻 Tech Stack
